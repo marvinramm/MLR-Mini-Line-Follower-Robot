@@ -100,9 +100,19 @@ Driving and line following work normally. Q1 itself is placed correctly.
 
 ## License
 
-© 2024 Marvin Ramm. Open source with attribution:
+The MLR is **open source**:
 
-- Code (`firmware/`): [MIT](LICENSE)
-- Hardware and documentation: [CC BY 4.0](hardware/LICENSE)
+| Part | License |
+|---|---|
+| Code (`firmware/`) | [MIT](LICENSE) |
+| Hardware and documentation | [CC BY 4.0](hardware/LICENSE) |
 
-Commercial use is allowed. Credit "MLR by Marvin Ramm" with a link to this repository. Details, including the third-party Madgwick filter, are in [LICENSING.md](LICENSING.md).
+| | |
+|---|---|
+| ✅ Private use | free |
+| ✅ Building, modifying and sharing it | free, with **attribution**: credit "MLR by Marvin Ramm" with a link to this repository |
+| ✅ **Commercial use** (selling boards, kits or products based on it) | **allowed**, with the same attribution |
+
+Details, including the third-party Madgwick filter, are in [LICENSING.md](LICENSING.md).
+
+Copyright © 2024 Marvin Ramm
