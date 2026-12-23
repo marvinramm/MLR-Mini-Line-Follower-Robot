@@ -9,7 +9,7 @@
   <img src="docs/images/mlr_demo.gif" alt="MLR following a black line" width="80%">
 </p>
 
-I developed the MLR in 2024 in a group project at HTW Berlin. In the full project, a glove controls the robot over ESP-NOW; that part is not included here. This repository contains the 4-layer board and my firmware. The goal: a robot smaller than a hand and lighter than 80 g that follows a line, detects colours and aligns itself with a gyroscope.
+I developed the MLR in 2024 during my studies at HTW Berlin. The robot is entirely my own work, from the 4-layer board to the firmware. It can also be controlled over ESP-NOW by a glove from a separate team project, which is not included here. The goal: a robot smaller than a hand and lighter than 80 g that follows a line, detects colours and aligns itself with a gyroscope.
 
 <p align="center">
   <img src="docs/images/mlr_render.jpg" alt="MLR render" width="49%">
